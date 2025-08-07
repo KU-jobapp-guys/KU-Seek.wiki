@@ -1,0 +1,22 @@
+# KU-Seek Home Page
+
+## Welcome to the KU-Seek wiki!
+
+This wiki serves to inform users about:
+- What KU-Seek is for
+- How to run KU-Seek and install required software
+- How to use KU-Seek and its features
+
+## Project Documents
+
+This wiki contains project documents for all things related to KU-Seek
+
+### List of project documents:
+- [[Project Plan]]
+- [[Requirements]]
+- [Vision and Scope](#) document
+- [Summary](../wiki/Retrospective) of Retrospectives
+- [Design documents](../wiki/Design%20documents)
+- [Style guide](../wiki/Coding%20Style%20Guide) for practices used during development
+- [[User stories]]
+- [[Use cases]]
