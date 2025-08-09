@@ -3,4 +3,4 @@ This page contains all technical/design documents for KU Seek
 
 - [[User stories]]
 - [[UML diagrams]]
-- [[Sequence diagrams]]
+- [[Project Proposal document]]
