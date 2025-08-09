@@ -14,7 +14,7 @@ This wiki contains project documents for all things related to KU-Seek
 ### List of project documents:
 - [[Project Plan]]
 - [[Requirements]]
-- [Vision and Scope](#) document
+- [Vision and Scope](https://docs.google.com/document/d/1drI1iw7upJMmOURIxZ2GX0g4_XWtsGFf3WSRITJBdzQ/edit?usp=sharing) document
 - [Summary](../wiki/Retrospective) of Retrospectives
 - [Design documents](../wiki/Design%20documents)
 - [Style guide](../wiki/Coding%20Style%20Guide) for practices used during development
