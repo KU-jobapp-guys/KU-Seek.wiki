@@ -12,6 +12,7 @@ This wiki serves to inform users about:
 This wiki contains project documents for all things related to KU-Seek
 
 ### List of project documents:
+- [[Installation Guide]]
 - [[Project Plan]]
 - [[Requirements]]
 - [Vision and Scope](https://docs.google.com/document/d/1drI1iw7upJMmOURIxZ2GX0g4_XWtsGFf3WSRITJBdzQ/edit?usp=sharing) document
