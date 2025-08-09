@@ -3,14 +3,14 @@
 ## Documents
 - [Design documents](../wiki/Design%20documents)
 - [[Project Plan]]
-- [Vision and Scope](#)
+- [Vision and Scope](https://docs.google.com/document/d/1drI1iw7upJMmOURIxZ2GX0g4_XWtsGFf3WSRITJBdzQ/edit?usp=sharing)
 - [Style guide](../wiki/Coding%20Style%20Guide)
 - [[Branching guidelines]]
 - [[Team Charter]]
 - [[User stories]]
 - [[Use cases]]
 
-## [Iteration plans]((../wiki/Iteration%20plan))
+## [Iteration plans](../wiki/Iteration%20plan)
 - To Be Added
 
 ## [Retrospectives](../wiki/Retrospective)
