@@ -1,7 +1,7 @@
 ## [Home page](https://github.com/KU-jobapp-guys/KU-Seek/wiki)
 
 ## Documents
-- [Installation Guide]
+- [[Installation Guide]]
 - [Design documents](../wiki/Design%20documents)
 - [[Project Plan]]
 - [Vision and Scope](https://docs.google.com/document/d/1drI1iw7upJMmOURIxZ2GX0g4_XWtsGFf3WSRITJBdzQ/edit?usp=sharing)
