@@ -25,7 +25,7 @@ This page details the use cases of KU Seek and the flow for each action.
 ## Glossary
 |Word|Meaning|
 |-|-|
-|Student| A user who is or has enrolled in KU|
-|Corporate user| A user who has a corporate level account|
+|Student| A verified user who is or has enrolled in KU|
+|Corporate user| A verified user who has a corporate level account|
 |Admin| A user who has administrative privileges|
 |User| An authenticated visitor|
