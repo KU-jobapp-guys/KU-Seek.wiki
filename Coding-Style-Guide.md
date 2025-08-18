@@ -1,5 +1,3 @@
-# Coding Style Guide
-
 This style guide ensures that our project is consistent, maintainable, and easy for all contributors to work on.  
 The project spans multiple languages (TypeScript, Python, SQL), so conventions are defined per stack.
 
