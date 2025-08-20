@@ -10,6 +10,7 @@
   - Code must follow the coding style written in [[Coding Style Guide]]
 - We value commitment to our agreements and time commitments as described in [[Project Plan]]
 - We value clarity of branches with conventions described in [[Branching guidelines]]
+- We value fairness in work distribution, thus we want to distribute tasks such that everyone has around 13 hours of work per iteration.
 
 ## Agreements
 - When tagged or requested in discord, members must respond within 24 hours.
