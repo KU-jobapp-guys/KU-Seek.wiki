@@ -16,8 +16,9 @@ The project spans multiple languages (TypeScript, Python, SQL), so conventions a
 - Use `camelCase` for variables and functions.
 - Use `PascalCase` for components and classes.
 
-### Vue (IDK MUCH ABOUT VUE, CAN YOU ADD MORE TIMMY? I KNOW YOU ARE READING THIS)
+### Vue 
 
+- Follow the [official Vue](https://vuejs.org/style-guide/) style guide
 - Keep templates clean, avoid complex logic in HTML.
 - Extract reusable UI parts into components (`/components` folder).
 - Use **Tailwind CSS** consistently (no inline styles).
