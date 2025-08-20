@@ -19,6 +19,7 @@ The project spans multiple languages (TypeScript, Python, SQL), so conventions a
 ### Vue 
 
 - Follow the [official Vue](https://vuejs.org/style-guide/) style guide
+  - Use the ESlint extension in VS code with the Vue plugin to automate code checking
 - Keep templates clean, avoid complex logic in HTML.
 - Extract reusable UI parts into components (`/components` folder).
 - Use **Tailwind CSS** consistently (no inline styles).
