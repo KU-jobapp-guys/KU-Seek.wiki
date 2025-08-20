@@ -21,3 +21,4 @@ This wiki contains project documents for all things related to KU-Seek
 - [Style guide](../wiki/Coding%20Style%20Guide) for practices used during development
 - [[User stories]]
 - [[Use cases]]
+- [[Team charter]]
