@@ -1,0 +1,13 @@
+# Team charter
+## Team Values
+- No approval unless all CI pass and the branch is up to date.
+- For PR where you are requesting a Peer Review:
+  - Specify what you want checked.
+  - Include a short summary of what its about.
+  - At least 2 members must review the pull request and write feedback.
+- Members reviewing PR must describe what was tested in the feedback.
+
+## Agreements
+Everyone must participate in meetings and classes on time.
+ - An absent member must give a reason as to why they are absent in the discord at least 3 hours in advance.
+
