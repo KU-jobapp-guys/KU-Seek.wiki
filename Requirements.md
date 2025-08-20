@@ -1,26 +1,26 @@
 ## Functional Requirements
-1. User account registration
-A user can use their Google Account to authenticate on the site
-2. User profile
-A user can edit their personal details using the profile page
-3.Profile verification
-A user can verify their account by submitting appropriate documentation
-4. Apply to the Job post
-A student can apply to a Job post on the Job board
-5. Job post moderation
-An admin can approve or reject a Job post created by a company
-6. Job post creation
-A company can create Job posts
-7. Job list filter
-A KU user can filter the Job board for Job posts
-8. Student Dashboard
-A Student can view their applied Job posts, Bookmarks and recent Job posts
-9. Company Dashboard
-A company can view their Job posts and applicants
-10. Email notification
-A student can be notified about their application status via Email
-11. Job bookmarking
-A student can bookmark interesting Job posts
+1. User account registration <br>
+A user can use their Google Account to authenticate on the site <br>
+2. User profile<br>
+A user can edit their personal details using the profile page <br>
+3. Profile verification <br>
+A user can verify their account by submitting appropriate documentation <br>
+4. Apply to the Job post <br>
+A student can apply to a Job post on the Job board <br>
+5. Job post moderation <br>
+An admin can approve or reject a Job post created by a company <br>
+6. Job post creation <br>
+A company can create Job posts <br>
+7. Job list filter <br>
+A KU user can filter the Job board for Job posts <br>
+8. Student Dashboard <br>
+A Student can view their applied Job posts, Bookmarks and recent Job posts <br>
+9. Company Dashboard <br>
+A company can view their Job posts and applicants <br>
+10. Email notification <br>
+A student can be notified about their application status via Email <br>
+11. Job bookmarking <br>
+A student can bookmark interesting Job posts <br>
 
 ## Non-functional requirements
 - The application will be portable and can be run on Windows, macOS, and Linux
