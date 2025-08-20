@@ -14,4 +14,3 @@
 - When working on a task, members must update the task's status on the project board
 - Everyone must participate in meetings and classes on time.
   - An absent member must give a reason as to why they are absent in the discord at least 3 hours in advance.
-- The member named Kasidet Uthaiwiwatkul is to keep his tomfoolery for after formal meetings.
