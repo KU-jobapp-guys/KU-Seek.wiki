@@ -6,8 +6,12 @@
   - Include a short summary of what its about.
   - At least 2 members must review the pull request and write feedback.
 - Members reviewing PR must describe what was tested in the feedback.
+- Code must follow the coding style written in [[Coding Style Guide]]
 
 ## Agreements
-Everyone must participate in meetings and classes on time.
+- When tagged or requested in discord, members must respond within 24 hours.
+  - Unless the member is deceased.
+- When working on a task, members must update the task's status on the project board
+- Everyone must participate in meetings and classes on time.
  - An absent member must give a reason as to why they are absent in the discord at least 3 hours in advance.
 
