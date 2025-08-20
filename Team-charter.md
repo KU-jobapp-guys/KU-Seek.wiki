@@ -1,12 +1,13 @@
 # Team charter
 ## Team Values
-- No approval unless all CI pass and the branch is up to date.
-- For PR where you are requesting a Peer Review:
-  - Specify what you want checked.
-  - Include a short summary of what its about.
-  - At least 2 members must review the pull request and write feedback.
-- Members reviewing PR must describe what was tested in the feedback.
-- Code must follow the coding style written in [[Coding Style Guide]]
+- We value clear feedback and completeness of pull requests
+  - No approval unless all CI pass and the branch is up to date.
+  - For PR where you are requesting a Peer Review:
+    - Specify what you want checked.
+    - Include a short summary of what its about.
+    - At least 2 members must review the pull request and write feedback.
+  - Members reviewing PR must describe what was tested in the feedback.
+  - Code must follow the coding style written in [[Coding Style Guide]]
 
 ## Agreements
 - When tagged or requested in discord, members must respond within 24 hours.
