@@ -9,6 +9,7 @@
 - [[Branching guidelines]]
 - [[User stories]]
 - [[Use cases]]
+- [[Team Charter]]
 
 ## [Iteration plans](../wiki/Iteration%20plan)
 - To Be Added
