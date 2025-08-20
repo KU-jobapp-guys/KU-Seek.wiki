@@ -8,7 +8,8 @@
     - At least 2 members must review the pull request and write feedback.
   - Members reviewing PR must describe what was tested in the feedback.
   - Code must follow the coding style written in [[Coding Style Guide]]
-- We value our agreements and time commitment as described in [[Project Plan]]
+- We value commitment to our agreements and time commitments as described in [[Project Plan]]
+- We value clarity of branches with conventions described in [[Branching guidelines]]
 
 ## Agreements
 - When tagged or requested in discord, members must respond within 24 hours.
