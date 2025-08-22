@@ -33,9 +33,11 @@ A student can bookmark interesting Job posts <br>
 - The site will only allow authenticated users to use its features.
 
 ## Tech-stack
-Frontend : Vue, Typescript, Tailwind CSS <br>
+Frontend : Vue, Typescript, Tailwind CSS, vite <br>
 Backend : Swagger, Flask, Python <br>
 Database: MySQL <br>
 IDE: Visual Studio Code <br>
+Code Linter: Eslint, Ruff <br>
+Code Formatter: Ruff, Prettier <br>
 
 Reference: [KU-Seek SRS documentation](https://docs.google.com/document/d/1XC9J9rNeZg1j1wCw0Hof0KJQDLTcvWyA-OPj4Nf3wPY/edit?tab=t.0)
