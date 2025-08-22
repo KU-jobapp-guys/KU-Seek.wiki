@@ -57,6 +57,8 @@ def Add_task(task):
 
 ### Docstrings
 Use ISP's special sphinx-style docstring
+- Use type hints for parameters and return value.
+- Do not include parameter type in parameter definition.
 ```
 def average(values: Collection[float|int]) -> float:
     """Compute the arithmetic average of a collection of values.
@@ -67,7 +69,7 @@ def average(values: Collection[float|int]) -> float:
     """
 ```
 ### Type hints
-Use collections.abc instead of typing
+Use collections.abc instead of typing.
 
 ### Code Checking and Formatting Tools
 - Use [Ruff](https://docs.astral.sh/ruff/) for code checking and formatting.
