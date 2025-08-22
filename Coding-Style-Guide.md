@@ -27,12 +27,50 @@ The project spans multiple languages (TypeScript, Python, SQL), so conventions a
 
 ## 3. Backend (Flask + Python)
 
-### Python Code Style
-- Follow **PEP 8** style guide.
-- Use `snake_case` for variables, functions, and file names.
-- Use `PascalCase` for classes.
-- Use type hints in all function signatures.
-- Max line length: 100 characters.
+### Coding Style
+Use [Black coding style](https://black.readthedocs.io/en/stable/)
+
+### Naming Convention
+Use [PEP8 naming convention](https://peps.python.org/pep-0008/)
+
+### When to raise an exception
+Raise an exception when:
+- An invalid argument is used
+- An object does not exist
+- An Error occurs such as a ValueError
+### Handling Exceptions
+Write logic to redirect or handle exceptions. Do not just return a message or log to console.
+
+### If statements
+In general, try to check using guard clauses instead of multiple nested if statements
+for example: 
+```
+# the following is pseudo code
+def Add_task(task):
+    If the task is not valid:
+        raise SomeException
+    If the User is not Authenticated
+        redirect the user to login and comeback later
+    # business logic
+    return
+```
+
+### Docstrings
+Use ISP's special sphinx-style docstring
+```
+def average(values: Collection[float|int]) -> float:
+    """Compute the arithmetic average of a collection of values.
+
+    :param values: non-empty collection of numeric values to average
+    :returns: the population average of the values
+    :raises ValueError: if collection is empty or contains invalid values
+    """
+```
+### Type hints
+Use collections.abc instead of typing
+
+### Code Checking and Formatting Tools
+- Use [Ruff](https://docs.astral.sh/ruff/) for code checking and formatting.
 
 ### Flask Project Structure
 - Follow MVC pattern:
@@ -54,14 +92,14 @@ The project spans multiple languages (TypeScript, Python, SQL), so conventions a
 
 ## 4. Database (MySQL)
 - Table names should be **snake_case**, pluralized (e.g., `users`, `job_posts`).
-- Primary key: `id` (auto-increment).
-- Foreign keys: `<related_table>_id`.
+- All tables must have an `id` column and the column must be `AUTOINCREMENT` and `UNIQUE`
+- Foreign key names are to follow this format: `<related_table>_id`.
 - Use consistent data types:
   - VARCHAR(255) for strings
   - INT for IDs
   - BOOLEAN for true/false
   - DATETIME for timestamps
-- Always add **constraints** (NOT NULL, UNIQUE, FOREIGN KEY).
+- Define **constraints** (NOT NULL, UNIQUE, FOREIGN KEY) where appropriate.
 
 
 ## 5. API (Swagger + REST Conventions)
