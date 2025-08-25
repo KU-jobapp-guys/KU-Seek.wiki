@@ -5,4 +5,4 @@
 
 ## Domain Diagram
 
-<img width="1010" height="290" alt="KU-Seek-Domain" src="https://github.com/user-attachments/assets/52b14b28-65b9-4064-8f04-67a92c02e36b" />
+<img width="1195" height="1010" alt="KU-Seek-Domain" src="https://github.com/user-attachments/assets/c7953c7b-305d-4b50-ac05-6491d00a9a3e" />
