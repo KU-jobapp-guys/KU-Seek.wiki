@@ -12,7 +12,19 @@
 - [[Team charter]]
 
 ## [Iteration plans](../wiki/Iteration%20plan)
-- To Be Added
+- [[Iteration 1 plan]] 
+
+- [[Iteration 2 plan]]
+
+- [[Iteration 3 plan]] 
+
+- [[Iteration 4 plan]]
+
+- [[Iteration 5 plan]]
+
+- [[Iteration 6 plan]] 
+
+- [[Iteration 7 plan]]
 
 ## [Retrospectives](../wiki/Retrospective)
 - To Be Added
