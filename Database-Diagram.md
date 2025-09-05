@@ -1,1 +1,1 @@
-<img width="2068" height="2055" alt="databaseDiagram" src="https://github.com/user-attachments/assets/611a4caa-a6b9-44ce-bb0e-a554ac4785ba" />
+<img src="https://github.com/user-attachments/assets/21affc32-dcd3-4aa5-b663-8bed2da5fa4f" style="max-width:100%; height:auto;">
