@@ -1,4 +1,4 @@
-# Iteration 1 plans
+# Iteration 2 plans
 
 ## Goals
 The goal of the first iteration of KU-Seek is to define the scope of the application as well as prepare the presentation slides for project elaboration.
