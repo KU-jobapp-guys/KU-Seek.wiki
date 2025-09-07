@@ -1,4 +1,4 @@
-# Iteration 1 plans
+# Iteration 2 plans
 
 ## Goals
 The goal of the second iteration of KU-Seek is to give a more concrete view of the application. Focusing on designing and delivery of demo products.
