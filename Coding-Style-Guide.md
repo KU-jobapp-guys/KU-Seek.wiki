@@ -24,6 +24,16 @@ The project spans multiple languages (TypeScript, Python, SQL), so conventions a
 - Extract reusable UI parts into components (`/components` folder).
 - Use **Tailwind CSS** consistently (no inline styles).
 
+### File Structure
+| Folder      | Purpose                                                    |
+|-------------|------------------------------------------------------------|
+|/assets      | Stores images, icons, and static resources                 |
+|/components  | Contains reusable Vue components                           |
+|/configs     | Centralized config values (e.g. filter fields, tag color)  |
+|/data        | Provides mock data for testing/demo                        |
+|/libs        | Utility functions and helpers                              |
+|/router      | Defines Vue Router configuration and route files           |
+|/views       | Contains page-level components mapped to routes            |
 
 ## 3. Backend (Flask + Python)
 
