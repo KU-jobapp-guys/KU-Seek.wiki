@@ -5,5 +5,6 @@
 - I will prioritize my tasks better. 
 
 ## Chompoo
+- I will work within the scope of the task.
 
 ## Delta
