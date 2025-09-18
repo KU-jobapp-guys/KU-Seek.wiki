@@ -22,3 +22,4 @@ This wiki contains project documents for all things related to KU-Seek
 - [[User stories]]
 - [[Use cases]]
 - [[Team charter]]
+- [[Personal commitments]]
