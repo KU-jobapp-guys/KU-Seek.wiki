@@ -1,5 +1,5 @@
 ## Timmy
-- I will try to be less scary during meetings.
+- I will try to be less scary/formal during meetings.
 
 ## Ichi
 
