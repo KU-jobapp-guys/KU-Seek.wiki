@@ -29,4 +29,4 @@
 - [[Iteration 4 retrospective]]
 - [[Iteration 5 retrospective]]
 - [[Iteration 6 retrospective]]
-- [[Iteration 7 retrospective]]
+- [[Iteration 8 retrospective]]
