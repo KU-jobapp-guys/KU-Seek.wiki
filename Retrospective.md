@@ -13,4 +13,6 @@ This page contains links to all retrospectives created for each iterative cycle 
 
 [[Iteration 6 retrospective]]
 
-[[Iteration 7 retrospective]]
+[[Iteration 8 retrospective]]
+
+[[Iteration 9 retrospective]]
