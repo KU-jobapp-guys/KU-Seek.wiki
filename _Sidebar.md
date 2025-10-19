@@ -10,6 +10,7 @@
 - [[User stories]]
 - [[Use cases]]
 - [[Team charter]]
+- [[Closing Thoughts]]
 
 ## [Iteration plans](../wiki/Iteration%20plan)
 
@@ -20,6 +21,10 @@
 - [[Iteration 5 plan]]
 - [[Iteration 6 plan]] 
 - [[Iteration 7 plan]]
+- [[Iteration 8 plan]]
+- [[Iteration 9 plan]]
+- [[Iteration 10 plan]]
+- [[Iteration 10 plan]]
 
 ## [Retrospectives](../wiki/Retrospective)
 
@@ -30,3 +35,6 @@
 - [[Iteration 5 retrospective]]
 - [[Iteration 6 retrospective]]
 - [[Iteration 8 retrospective]]
+- [[Iteration 9 retrospective]]
+- [[Iteration 10 retrospective]]
+- [[Iteration 11 retrospective]]
