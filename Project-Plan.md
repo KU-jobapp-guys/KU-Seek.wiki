@@ -6,7 +6,7 @@ the requirements as specified in [[Requirements]]. The application will be porta
 ## Development Process
 The development will use an iterative and incremental process. Each iteration has a length of 1 week and starts on Monday and ends on Sunday at 18:00. \
 Before the start of an iteration on Sunday at around 20:00-21:00, the team will have a meeting and discuss the work to be done in the iteration. \
-A retrospective of the iteration will also be conducted every Saturday at 16:00. \
+A retrospective of the iteration will also be conducted every Sunday at 16:00. \
 The code developed will follow the guideline as described in [[Coding Style Guide]]
 
 ## Workflow
