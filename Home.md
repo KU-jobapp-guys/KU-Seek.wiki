@@ -20,7 +20,7 @@ This wiki contains project documents for all things related to KU-Seek
 - [Summary of Retrospectives](../wiki/Retrospective)
 - [Design documents](../wiki/Design%20documents)
 - [Style guide](../wiki/Coding%20Style%20Guide) for practices used during development
-- [[Branching Guideline]]
+- [[Branching guidelines]]
 - [[User stories]]
 - [[Use cases]]
 - [[Team charter]]
